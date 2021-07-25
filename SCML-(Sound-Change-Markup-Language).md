@@ -12,7 +12,7 @@ See below for a working draft of the XML schema that defines SCML.
 Below is an example SCML file:
 
 ```xml
-<scml>
+<scml def="scml.xsd">
     <!-- After completing the following stage, Pyphon will output stage1.csv -->
     <stage id=1>
         <!-- The following change lowers and unrounds any vowels that appear after a sonorant+plosive sequence -->
